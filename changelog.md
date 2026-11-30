@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.3
+
+- Port for Geode 6.1.0
+
 ## v1.2.2
 
 - Use the enum GameVar instead 0025 (for Windowed mode)
