@@ -7,4 +7,4 @@ Only tested on my pc (Debian Trixie with Hyprland)
 Left: after
 Right: before
 
-![Before and after](before_after.png)
+![Before and after](resources/before_after.png)

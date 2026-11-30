@@ -5,7 +5,7 @@
   },
   "id": "alfakynz.linux-fullscreen-fix",
   "name": "Linux Fullscreen Fix",
-  "version": "v1.2.3",
+  "version": "v1.2.4",
   "developer": "Alfakynz",
   "description": "Fixes fullscreen issues on Linux & Hyprland",
   "tags": ["offline", "bugfix"],
@@ -16,5 +16,10 @@
   "issues": {
     "url": "https://github.com/Alfakynz/Linux-Fullscreen-Fix/issues",
     "info": "If you encounter any issue, please report it on the GitHub issues page or on my Discord server."
+  },
+  "resources": {
+    "files": [
+      "resources/before_after.png"
+    ]
   }
 }

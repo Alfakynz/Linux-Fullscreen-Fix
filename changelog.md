@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.4
+
+- Fix the image in about.md
+
 ## v1.2.3
 
 - Port for Geode 6.1.0
